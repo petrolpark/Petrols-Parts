@@ -184,7 +184,7 @@ public class DifferentialBlockEntity extends CompositeKineticBlockEntity {
             if (connectedViaAxes) {
                 ratio = 1f;
             } else {
-                return 0f; // The copied code isn't needed here, since the ring's behavior can be left to Create's default rules
+                return 0f; // Create handles the rest here (check `RotationPropagator`)
             };
 
             return ratio;
