@@ -184,7 +184,7 @@ public class DifferentialBlockEntity extends CompositeKineticBlockEntity {
             if (connectedViaAxes) {
                 ratio = 1f;
             } else if (ICogWheel.isSmallCog(stateTo)) {
-                ratio = -0.5f;
+                ratio = -2f;
             } else if (ICogWheel.isLargeCog(stateTo)) { // Copied from RotationPropagator
                 final Axis fromAxis = DifferentialBlockEntity.super.getBlockState().getValue(DifferentialBlock.AXIS);
                 final Axis toAxis = stateTo.getValue(CogWheelBlock.AXIS);
